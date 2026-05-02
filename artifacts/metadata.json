@@ -1,0 +1,26 @@
+{
+  "input_features": [
+    "hours_coding",
+    "coffee_intake_mg",
+    "sleep_hours",
+    "distractions",
+    "commits",
+    "ai_usage_hours",
+    "cognitive_load"
+  ],
+  "sleep_features": [
+    "hours_coding",
+    "coffee_intake_mg",
+    "distractions",
+    "commits",
+    "ai_usage_hours",
+    "cognitive_load"
+  ],
+  "best_classifier_name": "KNN",
+  "best_k": 3,
+  "risk_logic": {
+    "description": "Risk; kahve tüketimi arttıkça ve uyku azaldıkça artar.",
+    "low_threshold": 35,
+    "medium_threshold": 65
+  }
+}
